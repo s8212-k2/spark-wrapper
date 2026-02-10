@@ -1,0 +1,37 @@
+# ============================================
+# Java Spark Wrapper - Docker Compose
+# ============================================
+
+version: '3.8'
+
+services:
+  spark-wrapper:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: java-spark-wrapper
+    ports:
+      - "${APP_PORT:-8086}:8086"
+    environment:
+      - APP_PORT=8086
+      - JAVA_OPTS=-Xmx4g -Xms1g
+      - SPARK_DRIVER_MEMORY=2g
+    volumes:
+      - spark-uploads:/app/uploads
+      - spark-exports:/app/exports
+      - spark-logs:/app/logs
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8086/api/spark/status"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+
+volumes:
+  spark-uploads:
+    driver: local
+  spark-exports:
+    driver: local
+  spark-logs:
+    driver: local

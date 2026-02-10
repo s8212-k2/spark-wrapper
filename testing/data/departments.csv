@@ -1,0 +1,6 @@
+dept_id,dept_name,location,manager
+1,Engineering,Building A,Alice Johnson
+2,Marketing,Building B,Bob Williams
+3,Sales,Building C,Carol Davis
+4,HR,Building A,David Lee
+5,Finance,Building D,Eve Wilson

@@ -1,0 +1,6 @@
+dept_id,dept_name,manager_id,location
+1,Engineering,1,San Francisco
+2,Sales,3,New York
+3,Marketing,5,Los Angeles
+4,HR,7,Chicago
+5,Finance,2,Boston

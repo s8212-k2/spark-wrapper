@@ -1,0 +1,11 @@
+project_id,project_name,dept_id,budget,status,employee_id
+1,Website Redesign,1,50000,Active,1
+2,Marketing Campaign,2,75000,Active,2
+3,Mobile App,1,120000,Active,3
+4,Sales Dashboard,3,30000,Completed,4
+5,Data Pipeline,1,95000,Active,5
+6,Brand Refresh,2,45000,Planning,6
+7,CRM Integration,3,60000,Active,7
+8,Cloud Migration,1,200000,Active,8
+9,Social Media,2,35000,Active,9
+10,Customer Portal,1,150000,Planning,10

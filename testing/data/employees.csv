@@ -1,0 +1,11 @@
+id,name,department,salary,city,age
+1,John Doe,Engineering,75000,New York,32
+2,Jane Smith,Marketing,62000,San Francisco,28
+3,Bob Johnson,Engineering,80000,New York,35
+4,Alice Williams,Sales,55000,Chicago,30
+5,Charlie Brown,Engineering,90000,San Francisco,40
+6,Diana Prince,Marketing,65000,Chicago,33
+7,Edward Norton,Sales,58000,New York,29
+8,Fiona Apple,Engineering,85000,San Francisco,37
+9,George Lucas,Marketing,70000,Chicago,45
+10,Hannah Montana,Sales,52000,New York,26

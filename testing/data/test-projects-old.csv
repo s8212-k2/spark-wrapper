@@ -1,0 +1,11 @@
+project_id,project_name,employee_id,budget,status
+101,Cloud Migration,1,500000,Active
+102,Website Redesign,3,150000,Active
+103,Data Pipeline,1,300000,Completed
+104,Mobile App,5,250000,Active
+105,Analytics Dashboard,2,180000,Active
+106,Security Audit,4,120000,Planning
+107,API Gateway,1,200000,Active
+108,Customer Portal,6,175000,Completed
+109,ML Platform,2,400000,Active
+110,DevOps Tools,8,90000,Planning

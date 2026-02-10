@@ -1,0 +1,20 @@
+# Docker ignore for faster builds
+target/
+node_modules/
+frontend/generated/
+.git/
+.idea/
+*.iml
+logs/
+uploads/
+exports/
+temp/
+spark-warehouse/
+metastore_db/
+*.log
+.env
+backups/
+testing/
+docs/
+*.md
+!README.md

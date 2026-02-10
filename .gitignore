@@ -1,0 +1,64 @@
+# Gitignore for Java Spark Wrapper
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Vaadin
+node_modules/
+frontend/generated/
+src/main/dev-bundle/
+package-lock.json
+webpack.generated.js
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.log
+hs_err_pid*
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Spark
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Application
+uploads/
+exports/
+temp/
+logs/
+backups/
+app.log
+.env
+
+# Runtime
+bin/.app.pid
+temp/
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
